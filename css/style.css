@@ -1,0 +1,234 @@
+nav h1{
+    text-align: center;
+    padding: 40px 40px;
+    color: maroon;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight:bold;
+    font-size: 80px;
+    text-decoration: none;
+    text-shadow: 8px 4px 4px plum;
+    opacity: 90%;
+
+
+
+
+}
+nav{
+    background-color: pink;
+    padding: 20px 20px;
+
+}
+nav ul{
+    list-style: none;
+    text-align: center;
+    
+}
+nav ul li {
+    display:inline;
+    margin: 10px 10px;
+    border: 1px solid;
+    padding: 5px 5px;
+    border-radius: 50px;
+    background-color: lightgoldenrodyellow;
+    transition: 0,4s;
+    animation: fadeIn 1s ease-in;
+
+
+}
+nav ul li a {
+    text-decoration: none;
+    color: black;
+    padding: 5px 5px;
+    display: inline-block;
+     transition: 0,4s;
+    animation: fadeIn 1s ease-in forwards;
+    
+    
+}
+nav ul li:hover {
+    background-color: white;
+    cursor: pointer;
+    transform: translateY(-2px);
+
+}
+ 
+
+p{
+    text-align:center ;
+    width: 100%;
+    height:auto;
+    margin: 20px 0px 35px 0px;
+    padding: 15px 30px;
+font-size: medium;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+opacity: 90%;
+animation: fadeIn 1.2s ease-in forwards;
+
+
+}
+body{
+    background-color: lightyellow;
+}
+.kontejner{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    margin: 20px auto 40px;
+padding: 0px 15px;
+flex-wrap: wrap;
+animation: fadeIn 1s ease-in;
+    transition: 0.4s;
+
+}
+.parfem{
+    
+    background-color: white;
+    border: 1px solid maroon;
+    border-radius: 40px;
+    width: 320px;
+    max-width: 100%;
+    padding:20px;
+    text-align: center;
+    overflow: hidden;
+    animation: fadeIn 1s ease-in;
+      will-change: transform;
+      transition: transform 0.3s ease box-shadow 0.3s ease;
+    
+    
+}
+.parfem img{
+    width: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    height:220px;
+    display: block;
+    margin: 0 auto 12px;
+    box-sizing: border-box;
+    animation: fadeIn 1s ease-in;
+    transition: transform o.35 ease;
+      will-change: transform;
+}
+.parfem:hover{
+    transform: scale(1.04);
+    box-shadow: 0 14px 28px lightgray;
+
+    
+}
+
+.parfem:hover h2{
+    color: green;
+   
+
+}
+.futer{
+    background-color:pink;
+    padding: 35px 40px 25px;
+    margin-top: 50px;
+    color: black;
+}
+.futer-red{ 
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin: 0px auto 20px;
+    font-size:larger;
+    max-width: 1100px;
+
+}
+.futer-sredina{
+    display: flex;
+    flex-direction: column;
+}
+.galerija{
+    background-color: pink;
+    padding: 15px 30px 20px;
+}
+.galerija ul{ 
+    text-align: center;
+    margin: 0px;
+    padding: 0px;
+}
+
+.ponuda{
+      background-color: white;
+    border: 1px solid maroon;
+    border-radius: 40px;
+    width: 400px;
+    padding:30px;
+    text-align: center;
+    transition: 0.3s;
+      will-change: transform;
+      transition: transform 0,35 ease;
+    
+}
+.ponuda img{
+    width: 100%;
+    height: auto;
+    display: block;
+    box-sizing: border-box;
+     transition: 0.3s;
+    animation: fadeIn 1s ease-in;
+    transition: transform 0.35 ease;
+      will-change: transform;
+}
+.ponuda:hover{
+    transform: scale(1.04);
+    box-shadow: 0 14px 28px lightgray;
+    .ponuda:hover img{
+        transform: scale(1,06);
+    }
+}
+.ponuda:hover h2{
+    color: green;
+}
+h2{
+    text-align: center;
+    animation: fadeIn 1s ease forwards;
+    color: maroon;
+}
+h1{
+     animation: fadeIn 5s ease forwards;
+     transform: scale(1,02);
+    }
+
+input{
+    padding: 7px;
+    border: 1px solid black;
+    outline: none;
+    display:block;
+    
+
+}
+.formaporuka{
+    display:flex;
+    justify-content: center;
+    align-items: flex-end;
+    width: 100%;
+    margin: 12px auto 25px;
+}
+.dugme{
+    display: block;
+    animation: fadeIn 1s ease-in;
+    transition: 0,4s;
+    
+}
+.dugme:hover{
+    background-color: lightskyblue;
+    cursor: pointer;
+    transform: translateY(-2);
+}
+.cene li:hover{
+    color: green;
+
+}
+@keyframes fadeIn{
+    form{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
