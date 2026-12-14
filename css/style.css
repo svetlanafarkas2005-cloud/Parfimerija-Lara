@@ -1,3 +1,7 @@
+html{
+    width: 100%;
+    overflow-x: hidden;
+}
 nav h1{
     text-align: center;
     padding: 40px 40px;
